@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#A2D710</color>
+    <color name="primary_dark">#FF3700B3</color>
+    <color name="primary_red">#BA0000</color>
+    <color name="background_dark">#0E1011</color>
+    <color name="surface_dark">#FF1E1E1E</color>
+    <color name="card_background">#222222</color>
+    <color name="dialog_background">#FF1E1E1E</color>
+    <color name="button_secondary">#FF3D3D3D</color>
+    <color name="cell_dead">#FF2C2C2C</color>
+    <color name="cell_alive">#FFBB86FC</color>
+    <color name="grid_line">#FF424242</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="vector">#1B1E27</color>
+    <color name="transparent">#00000000</color>
+</resources>

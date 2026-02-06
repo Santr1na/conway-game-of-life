@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Conway\'s Game Of Life</string>
+    <string name="maps_title">Карты</string>
+    <string name="settings">Настройки</string>
+    <string name="add_map">Добавить карту</string>
+    <string name="simulation_title">Симуляция: %s</string>
+    <string name="save_map">Сохранить</string>
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+    <string name="map_name">Название</string>
+    <string name="enter_name">Введите название карты</string>
+    <string name="width">Ширина</string>
+    <string name="height">Высота</string>
+    <string name="delete_map">Удалить карту</string>
+    <string name="delete_confirm">Удалить эту карту?</string>
+    <string name="start">Старт</string>
+    <string name="step">Шаг</string>
+    <string name="stop">Стоп</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="settings_files">Файлы</string>
+    <string name="import_map">Импорт карты</string>
+    <string name="export_map">Экспорт карты</string>
+    <string name="settings_simulation">Симуляция</string>
+    <string name="speed">Скорость</string>
+    <string name="settings_saved">Настройки сохранены</string>
+</resources>

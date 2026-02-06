@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="line">
+    <stroke android:color="@color/vector" android:width="2dp"/>
+    <padding android:left="10pt" android:right="10pt" android:bottom="1dp" android:top="1dp"/>
+</shape>
